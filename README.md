@@ -161,10 +161,11 @@
     <tr>
       <td width="495" align="left">
         <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" height="20" />
+        <img src="https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white" height="20" />
+        <img src="https://img.shields.io/badge/Tauri-268BD2?style=flat-square&logo=tauri&logoColor=white" height="20" />
         <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" height="20" />
         <img src="https://img.shields.io/badge/FreeRTOS-00599C?style=flat-square" height="20" />
         <img src="https://img.shields.io/badge/WiFi-42A5F5?style=flat-square&logo=wifi&logoColor=white" height="20" />
-        <img src="https://img.shields.io/badge/Tauri-268BD2?style=flat-square&logo=tauri&logoColor=white" height="20" />
         <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" height="20" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" height="20" />
         <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" height="20" />
