@@ -29,6 +29,48 @@
 
 <div align="center">
 
+<a href="https://github.com/Marni3/CPReady">
+  <img src="./profile/projects/cpready.svg" width="495" alt="CPReady" />
+</a>
+
+</div>
+
+<div align="center">
+  <table width="495">
+    <tr>
+      <td width="495" align="left">
+        <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" height="20" /> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" height="20" /> <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" height="20" /> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" height="20" /> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" height="20" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" height="20" /> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black" height="20" /> <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" height="20" /> <img src="https://img.shields.io/badge/PlatformIO-4E4E4E?style=flat-square&logo=platformio&logoColor=white" height="20" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+<br />
+
+<div align="center">
+
+<a href="https://github.com/CodeKheb/DALOY">
+  <img src="./profile/projects/daloy.svg" width="495" alt="DALOY" />
+</a>
+
+</div>
+
+<div align="center">
+  <table width="495">
+    <tr>
+      <td width="495" align="left">
+        <img src="https://img.shields.io/badge/Firebase-%23FFCA28?style=flat-square&logo=firebase&logoColor=black" height="20" /> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" height="20" /> <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" height="20" /> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" height="20" /> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" height="20" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" height="20" />  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" height="20" /> <img src="https://img.shields.io/badge/PlatformIO-4E4E4E?style=flat-square&logo=platformio&logoColor=white" height="20" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+<br />
+
+
+
+<div align="center">
+
 <a href="https://github.com/CodeKheb/Clingy">
   <img src="./profile/projects/clingy.svg" width="495" alt="Clingy" />
 </a>
@@ -67,26 +109,6 @@
   </table>
 </div>
 
-
-<div align="center">
-
-<a href="https://github.com/Marni3/CPReady">
-  <img src="./profile/projects/cpready.svg" width="495" alt="CPReady" />
-</a>
-
-</div>
-
-<div align="center">
-  <table width="495">
-    <tr>
-      <td width="495" align="left">
-        <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" height="20" /> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" height="20" /> <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" height="20" /> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" height="20" /> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" height="20" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" height="20" /> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black" height="20" /> <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" height="20" /> <img src="https://img.shields.io/badge/PlatformIO-4E4E4E?style=flat-square&logo=platformio&logoColor=white" height="20" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br />
 
 <div align="center">
 
